@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "en_001",
+      "language": "english",
+      "front": "serendipity",
+      "back": "La sérendipité\n\nEx. : \"The discovery of penicillin was a serendipity.\""
+    }
+  ]
+}
